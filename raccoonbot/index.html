@@ -58,7 +58,7 @@ else{document.getElementById("gerr").textContent="코드가 맞지 않습니다.
 <div class="shot"><img src="../assets/thumbs/raccoonbot_tool_aloha.jpg" alt="핸드트래킹 ALOHA 로봇팔 화면" loading="lazy"><span class="chip cat">로봇 시뮬레이션</span></div>
 <div class="bd"><div class="tags"><span class="chip lv">체험</span><span class="chip st" title="피지컬AI 단계">② 가상 환경</span><span class="chip st" title="피지컬AI 단계">③ 데이터·시범</span></div><h3>핸드트래킹 ALOHA 로봇팔</h3><p class="what">웹캠에 두 손을 비추면 시뮬레이션 속 ALOHA 양팔이 따라옵니다. 모방학습용 시범 데이터를 만드는 방식입니다.</p>
 <p class="try"><b>해 볼 것</b> · 「Start Camera」를 누르고 두 손을 움직입니다. 엄지와 검지를 오므리면 집게가 닫힙니다.</p><div class="tags"><span class="chip need">웹캠</span><span class="chip need">설치 없음</span></div>
-<div class="ft"><span></span><a class="open" href="https://qksrhrrltnf-ctrl.github.io/aloha_ik/" target="_blank" rel="noopener">열기 ↗</a></div></div></article><article class="tool" data-cat="robot" id="t-lerobot" style="--c:#e07b00">
+<div class="ft"><span></span><a class="open" href="https://techedu-lab.github.io/aloha_ik/" target="_blank" rel="noopener">열기 ↗</a></div></div></article><article class="tool" data-cat="robot" id="t-lerobot" style="--c:#e07b00">
 <div class="shot"><img src="../assets/thumbs/raccoonbot_tool_lerobot.jpg" alt="모방학습 시범 데이터 보기 (LeRobot) 화면" loading="lazy"><span class="chip cat">로봇 시뮬레이션</span></div>
 <div class="bd"><div class="tags"><span class="chip lv">선택</span><span class="chip st" title="피지컬AI 단계">③ 데이터·시범</span></div><h3>모방학습 시범 데이터 보기 (LeRobot)</h3><p class="what">실제 로봇 시범 한 편의 카메라 영상과 관절 값 그래프를 함께 재생합니다.</p>
 <p class="try"><b>해 볼 것</b> · 예시 데이터셋을 하나 고르고, 영상이 움직일 때 관절 그래프가 어떻게 변하는지 봅니다.</p><div class="tags"><span class="chip need">설치 없음</span></div>
@@ -206,7 +206,7 @@ a.dl .cg-sw{position:static;margin-left:6px;font-size:13px}
   var SLUG = CFG.slug || 'raccoonbot';
   var STATE_URL = CFG.stateUrl || '../gate/' + SLUG + '.json';
   // 저장소 원본(raw)을 먼저 읽는다: 관리가 커밋하면 바로 바뀜(Pages 다시 만들기 1~5분을 기다리지 않음). 막히면 Pages 사본.
-  var RAW_URL = CFG.rawUrl || 'https://raw.githubusercontent.com/qksrhrrltnf-ctrl/physical-ai-lab/main/gate/' + SLUG + '.json';
+  var RAW_URL = CFG.rawUrl || 'https://raw.githubusercontent.com/techedu-lab/physical-ai-lab/main/gate/' + SLUG + '.json';
   var ITER = 600000, POLL = 30000;
   var SEL = 'a.code-get, a.dl[href*=".sb3"]';
   var LS = 'cg-' + SLUG + '-';
